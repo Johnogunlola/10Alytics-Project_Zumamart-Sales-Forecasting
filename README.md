@@ -4,7 +4,6 @@
 ![Models](https://img.shields.io/badge/models-SARIMA%20%7C%20Holt--Winters%20%7C%20Seasonal--Na%C3%AFve%20%7C%20Na%C3%AFve-orange)
 ![Data](https://img.shields.io/badge/data-monthly%202013--2024-lightgrey)
 ![Status](https://img.shields.io/badge/status-project%20report-informational)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 > Twelve years of monthly supermarket sales (2013–2024), analysed for growth, seasonality, promotions and the 2020 disruption, then forecast with SARIMA. The best model reached a test MAE of 14.16 on a 24-month holdout and produced a 12-month outlook for 2025 to guide stock, staffing and cash planning.
 

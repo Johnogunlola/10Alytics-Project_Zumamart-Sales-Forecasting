@@ -52,7 +52,8 @@
 
 **Tech stack.** Python, pandas, NumPy, Matplotlib, seaborn, statsmodels, scikit-learn, Jupyter.
 
-![Monthly sales 2013–2024](images/sales_trend.png)
+<img width="738" height="500" alt="image" src="https://github.com/user-attachments/assets/2ea333cf-1aef-449e-bff8-ce2a65e65967" />
+
 *Monthly sales, 2013–2024: a rising baseline with recurring seasonal spikes.*
 
 ---
@@ -192,7 +193,8 @@ The forecast keeps the seasonal shape. **December is the peak** (628.8), followe
 
 > **These are model forecasts, not actual 2025 sales.** They are point forecasts made from data ending December 2024, with no prediction intervals. Compare them with real 2025 actuals before relying on them.
 
-![2025 forecast](images/forecast_2025.png)
+<img width="1157" height="493" alt="image" src="https://github.com/user-attachments/assets/1eeb004c-6908-4b5f-bf90-4914b68fa826" />
+
 
 ---
 
@@ -218,9 +220,11 @@ The forecast keeps the seasonal shape. **December is the peak** (628.8), followe
 7. **The series is non-stationary with stable annual seasonality.** Decomposition shows a rising trend, a repeating 12-month seasonal cycle and small residuals, with the 2020 movement visible in the residuals.
 8. **Models that capture seasonality win.** The two seasonal-aware models (SARIMA, Holt-Winters) cut error by roughly two-thirds or more against the baselines, and SARIMA edges ahead of Holt-Winters.
 
-![Average sales by month](images/monthly_pattern.png)
-![Correlation heatmap](images/correlation_heatmap.png)
-![Decomposition](images/decomposition.png)
+
+<img width="843" height="539" alt="image" src="https://github.com/user-attachments/assets/f8ff30a8-c20f-4839-8031-8b3fd45869ce" />
+
+<img width="1231" height="639" alt="image" src="https://github.com/user-attachments/assets/6765c711-e2b1-4908-8e82-82999c3487a3" />
+
 
 ---
 
@@ -335,20 +339,13 @@ print(final.forecast(12))
 
 Project presentation by the **10Alytics** team:
 
+- Ogunlola J. O.
 - Adeyemi B. M.
 - Ajileye O. S.
 - Rachel A. O.
-- Ogunlola J. O.
+
 
 **Contact:** open an issue on this repository.
-
----
-
-## License
-
-Distributed under the MIT License. See [`LICENSE`](LICENSE) for details. Check that you are permitted to publish the ZumaMart dataset before committing it to a public repository.
-
----
 
 ## Acknowledgements
 
